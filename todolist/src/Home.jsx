@@ -30,7 +30,7 @@ function Home() {
 
   return (
     <div className="home">
-        <h2>To do list</h2>
+        <h1>To do list</h1>
         <Create />
         {
             todos.length === 0 ?
